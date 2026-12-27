@@ -7,13 +7,15 @@
 
 <div align="center">
  
- 🔭 I’m currently pursuing **Data Science and Artificial Intelligence** from **Indian Institute of Technology BHilai**
+ 🔭 I’m currently pursuing **Data Science and Artificial Intelligence** from **Indian Institute of Technology Bhilai**
  
- 🌱 I’m currently learning **Agentic AI**
+ 🌱 I’m currently exploring **Agentic AI**
+
+ 🔍 My research field is **Understand and Learn to forget**
 
 💬 Ask me about **AI, Python, Database... or anything [here](https://github.com/ltd-ARYAN-pvt/ltd-ARYAN-pvt/issues)**
 
-⚡ Fun fact **Did you know that Machine learning is not going to destroy Humanity?**
+⚡ Fun fact **Did you know that Machine learning is not going to destroy Humanity? I am 🤣🤣**
 
  </div>
 
